@@ -1,0 +1,6 @@
+{
+  "name": "Solaris Horizon — Open-World 3D Racing",
+  "description": "An open-world 3D racing game built for Android touch and desktop play featuring coastal highways, red-rock canyons, custom supercars, and six distinct missions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
