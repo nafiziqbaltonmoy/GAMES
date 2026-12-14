@@ -50,9 +50,8 @@ jobs:
           CI: true
         run: |
           npm install --legacy-peer-deps --no-audit --no-fund @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
-          if [ ! -f capacitor.config.json ] && [ ! -f capacitor.config.ts ]; then
-            npx cap init "Solaris Horizon" "com.solarishorizon.racing" --web-dir dist
-          fi
+          rm -f capacitor.config.ts
+          node -e 'require("fs").writeFileSync("capacitor.config.json", JSON.stringify({ appId: "com.solarishorizon.racing", appName: "Solaris Horizon", webDir: "dist" }, null, 2))'
           if [ ! -d android ]; then
             npx cap add android
           fi
